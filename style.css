@@ -1,0 +1,35 @@
+.body{
+background-color: black;
+color: white;
+font-family: arial, sans-serif;
+text-align: center;
+padding: 20px;
+}
+
+
+.title{
+color: rgb(255, 255, 255);
+text-shadow: 2px 2px 4px rgb(126, 18, 18);
+}
+
+.p{
+font-size: 18px;
+margin: 15px;
+}
+
+.button{
+background-color: rgb(36, 105, 173);
+padding: 10px;
+margin: 10px;
+width: 40%;
+border-radius: 8px;
+cursor: pointer;
+font-size: 16px;
+font-weight: bold;
+}
+
+.linha{
+display: flex;
+justify-content: center;
+padding-top: 10px;
+}
